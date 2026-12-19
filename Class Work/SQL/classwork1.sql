@@ -1,0 +1,10 @@
+create database work;
+show databases;
+use work;
+create table student(sid int, sname varchar(15), location varchar(15));
+desc student;
+insert into student values (1, "Srabani", "Kolkata");
+insert into student values (2, "Bidu", "Ballygunge"), (3, "Rup", "Kasba");
+select * from student;
+select * from e_commerce;
+drop table student;
